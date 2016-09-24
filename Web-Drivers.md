@@ -48,6 +48,5 @@ or on specific tests like this:
 [Test, RequiresSTA]
 ```
 
-
 ### Others
 Check out [selenium downloads](http://www.seleniumhq.org/download/) for other drivers or updates.
