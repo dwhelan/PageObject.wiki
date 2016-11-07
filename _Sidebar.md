@@ -1,4 +1,4 @@
 ### Page Object Docs
 
-* **[[Page Elements|Elements]]**
+* **[[Elements|Elements]]**
   * **[[Select|Select]]**
