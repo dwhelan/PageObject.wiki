@@ -53,5 +53,5 @@ Options.SendKeys(Home); // select the first option
 Options.SendKeys(End);  // select the last option 
 Options.SendKeys(Up);   // select the previous option 
 Options.SendKeys(Down); // select the next option 
-Options.SendKeys("f");  // will select the first option starting with 'f' 
+Options.SendKeys("f");  // will select the first option starting with "f" 
 ```
