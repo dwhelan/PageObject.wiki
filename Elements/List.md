@@ -1,4 +1,4 @@
-A `List` element is used to interact with a `select` element.
+A `List` object is used to interact with a `select` element.
 
 ```html
 <select name='options'>
