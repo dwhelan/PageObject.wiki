@@ -2,3 +2,4 @@
 
 * **[[Page Elements|Elements]]**
   * **[[List|List]]**
+  * **[[Text|Text]]**

@@ -46,7 +46,7 @@ Options.Options; // "first", "second"
 ```
 
 ### Keyboard interactions
-You can call `SendKeys` with various keys to control the selection:
+You can use `SendKeys` to control the selected option by emulating keystrokes:
 
 ```cs
 Options.SendKeys(Home); // select the first option 
