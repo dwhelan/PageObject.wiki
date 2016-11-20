@@ -34,10 +34,11 @@ UserName.Value; // "Ada Lovelace"
 ```
 
 ### Keyboard interactions
-You can use `SendKeys` to control the text by emulating keystrokes:
+You can use `SendKeys` to update text by emulating keystrokes:
 
 ```cs
+UserName.SendKeys("abc");         // enter "abc" into the text element
 UserName.SendKeys(Control + "a"); // select all text 
-UserName.SendKeys(Home);          // position cursor at start of text 
-UserName.SendKeys(End);           // position cursor at end of text 
+UserName.SendKeys(Home);          // position cursor at start of text element
+UserName.SendKeys(End);           // position cursor at end of text element
 ```
