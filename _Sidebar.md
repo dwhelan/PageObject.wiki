@@ -5,4 +5,5 @@
   * **[[Text|Text]]**
 
 * **[[Browsers|Browsers]]**
+  * **[[Chrome|Chrome]]**
   * **[[PhantomJS|PhantomJS]]**

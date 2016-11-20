@@ -1,4 +1,3 @@
-# Phantomjs
 The easiest way to get PhantomJS support is to install the `Selenium.WebDriver.PhantomJS` NuGet package in your test project: 
 `Tools` | `NuGet Package Manager` | `Manage NuGet Packages for Solution`.
 
