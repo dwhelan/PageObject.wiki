@@ -4,6 +4,6 @@
   * **[[List|List]]**
   * **[[Text|Text]]**
 
-* **[[Browsers]]**
+* **[[Browser Support|Browsers]]**
   * **[[Chrome|Chrome]]**
   * **[[PhantomJS|PhantomJS]]**
