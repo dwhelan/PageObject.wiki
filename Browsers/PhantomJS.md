@@ -1,7 +1,6 @@
-The easiest way to get PhantomJS support is to install the `Selenium.WebDriver.PhantomJS` NuGet package in your test project: 
-`Tools` | `NuGet Package Manager` | `Manage NuGet Packages for Solution`.
+The easiest way to get PhantomJS support is to install the `Selenium.WebDriver.PhantomJS` NuGet package in your test project.
 
-For VS 2013, run `Tools` | `NuGet Package Manager` | `Packages Manager Console` and enter the following:
+At the package manager console in Visual Studio enter the following:
 
 ```
 PM> Install-Package Selenium.WebDriver.PhantomJS
