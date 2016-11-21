@@ -10,6 +10,6 @@ The `PageObject` has been tested with the following browsers:
   * **[[HtmlUnit|HtmlUnit]]**
 
 
-* **[[Chrome|Chrome]]**
-* **[[PhantomJS|PhantomJS]]**
-* **[[HtmlUnit|HtmlUnit]]**
+* [[Chrome|Chrome]]
+* [[PhantomJS|PhantomJS]]
+* [[HtmlUnit|HtmlUnit]]
